@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: #111111;
+  --app-card: #1a1a1a;
+  --app-header: #1c1c1e;
+  --app-orange: #ff6b1a;
+  --app-mint: #00c8a0;
+  --app-blue: #7baaff;
+  --text-muted: rgba(255, 255, 255, 0.5);
+  --text-hint: rgba(255, 255, 255, 0.25);
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--app-bg);
+  color: #fff;
+ -webkit-tap-highlight-color: transparent;
+}
+
+.safe-pb {
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
